@@ -29,7 +29,16 @@ class PluginTest(unittest.TestCase):
             cockpit = Cockpit(lambda m:None)
             try:
                 cmd = 'v-engineering-assignment-engine-decrease'
-                self.assertEqual(cockpit.press(cmd), (False, 'SEM POSIÇÃO'))
+                with patch('plugin.in_focus', return_value=False):
+                    self.assertEqual(cockpit.press(cmd), (False, 'SEM FOCO'))
+                with patch('plugin.in_focus', return_value=True), patch('plugin.send', return_value='ENVIADO') as sent:
+                    for system, key in [('weapons','f5'), ('engine','f6'), ('shields','f7')]:
+                        for direction, shortcut in [('increase',key), ('decrease',key+'+lalt')]:
+                            action = f'v-engineering-assignment-{system}-{direction}'
+                            self.assertEqual(cockpit.press(action), (True, ''))
+                            sent.assert_called_with(cockpit.keyboard, shortcut, .055)
+                    self.assertEqual(sent.call_count, 6)
+                    self.assertEqual(cockpit.press('v-power-toggle'), (False,'SEM POSIÇÃO'))
                 frame = Frame()
                 frame.actor.state.locomotion = 1
                 cockpit.telemetry.receive(frame)

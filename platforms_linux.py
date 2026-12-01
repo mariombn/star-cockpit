@@ -1,5 +1,6 @@
 """Janela do Wine em X11/XWayland e teclado virtual Linux."""
 from contextlib import contextmanager
+import time
 from Xlib import X, display, error
 from evdev import UInput, ecodes
 from PIL import Image
@@ -57,15 +58,17 @@ class Keyboard:
         self.device = None
 
     def prepare(self):
-        pass
+        if self.device is None:
+            # Anuncie somente teclas: BTN_MOUSE/BTN_GAMEPAD alteram a
+            # classificação do dispositivo no libinput. Aguarde o hotplug inicial.
+            self.device = UInput({ecodes.EV_KEY: [k for k in ecodes.keys if 0 < k < 248]},
+                                 name='go-deck Star Cockpit')
+            time.sleep(.25)
 
     def code(self, name):
         return ecodes.ecodes['KEY_' + name.upper()]
 
     def event(self, code, down):
-        if self.device is None:
-            self.device = UInput({ecodes.EV_KEY: [k for k in ecodes.keys if 0 < k < 768]},
-                                 name='go-deck Star Cockpit')
         self.device.write(ecodes.EV_KEY, code, int(down))
         self.device.syn()
 

@@ -14,8 +14,14 @@ from xml.etree.ElementTree import ParseError
 from controls import Keyboard, in_focus, send
 from equipment import EquipmentLog
 from flight_mode import FlightModeReader
-from panel import ACTIONS, FPS, bindings, tile
+from panel import ACTIONS, FPS, MODULES, bindings, tile
 from telemetry import Telemetry, player_context
+
+
+PIP_ACTIONS = {
+    f'v_engineering_assignment_{system}_{direction}'
+    for _, system in MODULES for direction in ('increase', 'decrease')
+}
 
 
 def live_directory(previous=None):
@@ -107,9 +113,10 @@ class Cockpit:
             return True, ''  # Um indicador pode ser consultado sem enviar entrada ao jogo.
         online, values = self.telemetry.snapshot()
         required = 'fps' if key in FPS else 'ship'
-        if not online or player_context(values) is None:
+        context = player_context(values) if online else None
+        if context is None and key.action not in PIP_ACTIONS:
             status = 'SEM POSIÇÃO'
-        elif player_context(values) != required:
+        elif context is not None and context != required:
             status = 'NO ASSENTO' if required == 'fps' else 'FORA DO POSTO'
         elif not in_focus():
             status = 'SEM FOCO'

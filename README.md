@@ -8,7 +8,9 @@
 
 No desktop, abra o catálogo de plugins do go-deck, escolha Star Citizen e instale. Para instalar manualmente, selecione o ZIP correspondente a seu sistema em [Releases](https://github.com/mariombn/star-cockpit/releases). As distribuições incluem o interpretador e as dependências para Windows x64 ou Linux x86-64. O go-deck inicia o processo do plugin e controla o hardware. O plugin também funciona só com o celular.
 
-O cliente do jogo deve disponibilizar o fluxo gRPC local na porta 2942. Na build usada para desenvolver o painel, o RSI Launcher precisa herdar **GRPC_CLIENT_SERVER_ENABLED=true** antes de iniciar o jogo. No Windows, um exemplo para uma sessão do PowerShell é:
+Os botões **+1 PIP** e **−1 PIP** também funcionam em sessões sem telemetria. Eles enviam o atalho configurado quando o jogo está em foco. A indicação de personagem a pé ou em EVA bloqueia esses comandos quando disponível. O MFD de energia da nave mostra a alocação resultante.
+
+Para os estados ao vivo, o cliente do jogo deve disponibilizar o fluxo gRPC local na porta 2942. Na build usada para desenvolver o painel, o RSI Launcher precisa herdar **GRPC_CLIENT_SERVER_ENABLED=true** antes de iniciar o jogo. No Windows, um exemplo para uma sessão do PowerShell é:
 
 ```powershell
 $env:GRPC_CLIENT_SERVER_ENABLED = 'true'
