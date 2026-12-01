@@ -7,7 +7,7 @@ sys.path.insert(0, str(ROOT))
 from panel import ACTIONS, action_name, tile
 
 manifest = {
-    'apiVersion': 1, 'id': 'star-cockpit', 'name': 'Star Citizen', 'version': '0.1.0',
+    'apiVersion': 1, 'id': 'star-cockpit', 'name': 'Star Citizen', 'version': '0.1.1',
     'description': 'Controle nave, energia e equipamento pessoal com imagens que acompanham o estado do jogo.',
     'image': 'icons/star-cockpit.png',
     'platforms': {'linux-amd64': 'bin/star-cockpit', 'windows-amd64': 'bin/star-cockpit.exe'},

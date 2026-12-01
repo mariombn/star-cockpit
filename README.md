@@ -48,7 +48,7 @@ python scripts/package.py
 python scripts/smoke.py
 ```
 
-O ponto de entrada de desenvolvimento é `python plugin.py`. O formato público das ações está em `go-deck-plugin.json`. O go-deck envia linhas JSON por stdin e recebe resultados e imagens PNG por stdout. O diagnóstico usa stderr. A publicação da tag `v0.1.0` dispara os builds nativos de Linux e Windows e anexa os ZIPs à release.
+O ponto de entrada de desenvolvimento é `python plugin.py`. O formato público das ações está em `go-deck-plugin.json`. O go-deck envia linhas JSON por stdin e recebe resultados e imagens PNG por stdout. O diagnóstico usa stderr. Depois de publicar o commit, envie sua tag de versão em um push separado. A CI compila no Linux e no Windows e testa o executável extraído de cada ZIP antes de publicar a release.
 
 Este projeto comunitário utiliza comunicação local do jogo. Star Citizen e suas marcas pertencem aos respectivos titulares. O esquema de telemetria e os comandos iniciais correspondem à build 13220821 e podem mudar com as versões do jogo. Licença do código em [LICENSE](LICENSE), dos ícones Lucide em [icons/LICENSE](icons/LICENSE) e das fontes em [fonts](fonts).
 
