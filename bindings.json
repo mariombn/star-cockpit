@@ -1,0 +1,130 @@
+{
+  "v_light_amplification_toggle": {
+    "map": "seat_general",
+    "keys": "ralt+l"
+  },
+  "v_flightready": {
+    "map": "spaceship_general",
+    "keys": "ralt+r"
+  },
+  "v_unlock_all_doors": {
+    "map": "spaceship_general",
+    "keys": ""
+  },
+  "v_toggle_landing_system": {
+    "map": "spaceship_movement",
+    "keys": "n"
+  },
+  "v_vtol_toggle": {
+    "map": "spaceship_movement",
+    "keys": "k"
+  },
+  "v_atc_request": {
+    "map": "spaceship_movement",
+    "keys": "lalt+n"
+  },
+  "v_master_mode_cycle_long": {
+    "map": "spaceship_movement",
+    "keys": "b"
+  },
+  "v_toggle_docking_request": {
+    "map": "spaceship_docking",
+    "keys": "ralt+n"
+  },
+  "v_power_toggle": {
+    "map": "spaceship_power",
+    "keys": "u"
+  },
+  "v_power_toggle_thrusters": {
+    "map": "spaceship_power",
+    "keys": "i"
+  },
+  "v_power_toggle_shields": {
+    "map": "spaceship_power",
+    "keys": "o"
+  },
+  "v_power_toggle_weapons": {
+    "map": "spaceship_power",
+    "keys": "p"
+  },
+  "v_engineering_assignment_engine_increase": {
+    "map": "spaceship_power",
+    "keys": "f6"
+  },
+  "v_engineering_assignment_engine_decrease": {
+    "map": "spaceship_power",
+    "keys": "f6+lalt"
+  },
+  "v_engineering_assignment_shields_increase": {
+    "map": "spaceship_power",
+    "keys": "f7"
+  },
+  "v_engineering_assignment_shields_decrease": {
+    "map": "spaceship_power",
+    "keys": "f7+lalt"
+  },
+  "v_engineering_assignment_weapons_increase": {
+    "map": "spaceship_power",
+    "keys": "f5"
+  },
+  "v_engineering_assignment_weapons_decrease": {
+    "map": "spaceship_power",
+    "keys": "f5+lalt"
+  },
+  "v_engineering_assignment_reset": {
+    "map": "spaceship_power",
+    "keys": "f8"
+  },
+  "v_lights": {
+    "map": "lights_controller",
+    "keys": "l"
+  },
+  "pc_pit_inventory": {
+    "map": "player_choice",
+    "keys": "i"
+  },
+  "toggleAttachHelmet": {
+    "map": "player",
+    "keys": "lalt+h"
+  },
+  "toggle_flashlight": {
+    "map": "player",
+    "keys": "t"
+  },
+  "visor_wipe": {
+    "map": "player",
+    "keys": "lalt+x"
+  },
+  "mobiglas": {
+    "map": "player",
+    "keys": "f1"
+  },
+  "select_primary_pit": {
+    "map": "player",
+    "keys": "1"
+  },
+  "select_secondary_pit": {
+    "map": "player",
+    "keys": "2"
+  },
+  "select_sidearm_pit": {
+    "map": "player",
+    "keys": "3"
+  },
+  "reload": {
+    "map": "player",
+    "keys": "r"
+  },
+  "holster": {
+    "map": "player",
+    "keys": "r"
+  },
+  "v_starmap": {
+    "map": "player",
+    "keys": "f2"
+  },
+  "select_gadget_pit": {
+    "map": "player",
+    "keys": "5"
+  }
+}

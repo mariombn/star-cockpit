@@ -1,0 +1,209 @@
+{
+  "apiVersion": 1,
+  "id": "star-cockpit",
+  "name": "Star Citizen",
+  "version": "0.1.0",
+  "description": "Controle nave, energia e equipamento pessoal com imagens que acompanham o estado do jogo.",
+  "image": "icons/star-cockpit.png",
+  "platforms": {
+    "linux-amd64": "bin/star-cockpit",
+    "windows-amd64": "bin/star-cockpit.exe"
+  },
+  "actions": [
+    {
+      "id": "v-power-toggle-weapons",
+      "name": "Armas",
+      "icon": "icons/actions/v-power-toggle-weapons.png"
+    },
+    {
+      "id": "v-power-toggle-thrusters",
+      "name": "Motor",
+      "icon": "icons/actions/v-power-toggle-thrusters.png"
+    },
+    {
+      "id": "v-power-toggle-shields",
+      "name": "Escudo",
+      "icon": "icons/actions/v-power-toggle-shields.png"
+    },
+    {
+      "id": "v-power-toggle",
+      "name": "Energia geral",
+      "icon": "icons/actions/v-power-toggle.png"
+    },
+    {
+      "id": "v-flightready",
+      "name": "Preparar",
+      "icon": "icons/actions/v-flightready.png"
+    },
+    {
+      "id": "v-atc-request",
+      "name": "Hangar",
+      "icon": "icons/actions/v-atc-request.png"
+    },
+    {
+      "id": "v-toggle-landing-system",
+      "name": "Trem",
+      "icon": "icons/actions/v-toggle-landing-system.png"
+    },
+    {
+      "id": "v-vtol-toggle",
+      "name": "VTOL",
+      "icon": "icons/actions/v-vtol-toggle.png"
+    },
+    {
+      "id": "v-lights",
+      "name": "Faróis",
+      "icon": "icons/actions/v-lights.png"
+    },
+    {
+      "id": "v-light-amplification-toggle",
+      "name": "Noturna",
+      "icon": "icons/actions/v-light-amplification-toggle.png"
+    },
+    {
+      "id": "status-crew",
+      "name": "Tripulação (indicador)",
+      "icon": "icons/actions/status-crew.png"
+    },
+    {
+      "id": "v-master-mode-cycle-long",
+      "name": "SCM / NAV",
+      "icon": "icons/actions/v-master-mode-cycle-long.png"
+    },
+    {
+      "id": "v-toggle-docking-request",
+      "name": "Acoplar",
+      "icon": "icons/actions/v-toggle-docking-request.png"
+    },
+    {
+      "id": "v-unlock-all-doors",
+      "name": "Destravar",
+      "icon": "icons/actions/v-unlock-all-doors.png"
+    },
+    {
+      "id": "v-engineering-assignment-weapons-increase",
+      "name": "Armas · +1 PIP",
+      "icon": "icons/actions/v-engineering-assignment-weapons-increase.png"
+    },
+    {
+      "id": "v-engineering-assignment-engine-increase",
+      "name": "Motor · +1 PIP",
+      "icon": "icons/actions/v-engineering-assignment-engine-increase.png"
+    },
+    {
+      "id": "v-engineering-assignment-shields-increase",
+      "name": "Escudo · +1 PIP",
+      "icon": "icons/actions/v-engineering-assignment-shields-increase.png"
+    },
+    {
+      "id": "v-engineering-assignment-reset",
+      "name": "Distribuição",
+      "icon": "icons/actions/v-engineering-assignment-reset.png"
+    },
+    {
+      "id": "status-coolers",
+      "name": "Refrigeração (indicador)",
+      "icon": "icons/actions/status-coolers.png"
+    },
+    {
+      "id": "v-engineering-assignment-weapons-decrease",
+      "name": "Armas · −1 PIP",
+      "icon": "icons/actions/v-engineering-assignment-weapons-decrease.png"
+    },
+    {
+      "id": "v-engineering-assignment-engine-decrease",
+      "name": "Motor · −1 PIP",
+      "icon": "icons/actions/v-engineering-assignment-engine-decrease.png"
+    },
+    {
+      "id": "v-engineering-assignment-shields-decrease",
+      "name": "Escudo · −1 PIP",
+      "icon": "icons/actions/v-engineering-assignment-shields-decrease.png"
+    },
+    {
+      "id": "status-sensors",
+      "name": "Sensores (indicador)",
+      "icon": "icons/actions/status-sensors.png"
+    },
+    {
+      "id": "status-life",
+      "name": "Vida a bordo (indicador)",
+      "icon": "icons/actions/status-life.png"
+    },
+    {
+      "id": "pc-pit-inventory",
+      "name": "Inventário",
+      "icon": "icons/actions/pc-pit-inventory.png"
+    },
+    {
+      "id": "toggleattachhelmet",
+      "name": "Capacete",
+      "icon": "icons/actions/toggleattachhelmet.png"
+    },
+    {
+      "id": "toggle-flashlight",
+      "name": "Lanterna",
+      "icon": "icons/actions/toggle-flashlight.png"
+    },
+    {
+      "id": "visor-wipe",
+      "name": "Viseira",
+      "icon": "icons/actions/visor-wipe.png"
+    },
+    {
+      "id": "mobiglas",
+      "name": "mobiGlas",
+      "icon": "icons/actions/mobiglas.png"
+    },
+    {
+      "id": "select-primary-pit",
+      "name": "Primária",
+      "icon": "icons/actions/select-primary-pit.png"
+    },
+    {
+      "id": "select-secondary-pit",
+      "name": "Secundária",
+      "icon": "icons/actions/select-secondary-pit.png"
+    },
+    {
+      "id": "select-sidearm-pit",
+      "name": "Pistola",
+      "icon": "icons/actions/select-sidearm-pit.png"
+    },
+    {
+      "id": "reload",
+      "name": "Munição",
+      "icon": "icons/actions/reload.png"
+    },
+    {
+      "id": "holster",
+      "name": "Coldre",
+      "icon": "icons/actions/holster.png"
+    },
+    {
+      "id": "v-starmap",
+      "name": "Mapa",
+      "icon": "icons/actions/v-starmap.png"
+    },
+    {
+      "id": "select-gadget-pit",
+      "name": "Dispositivo",
+      "icon": "icons/actions/select-gadget-pit.png"
+    },
+    {
+      "id": "status-health",
+      "name": "Saúde (indicador)",
+      "icon": "icons/actions/status-health.png"
+    },
+    {
+      "id": "status-oxygen",
+      "name": "Oxigênio (indicador)",
+      "icon": "icons/actions/status-oxygen.png"
+    },
+    {
+      "id": "status-movement",
+      "name": "Movimento (indicador)",
+      "icon": "icons/actions/status-movement.png"
+    }
+  ]
+}
